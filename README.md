@@ -10,4 +10,4 @@ The primary focus is on science, technology, engineering, and mathematics textbo
 
 ## Military Engineering Manuals
 
-The collection also includes a number of public domain engineering training manuals created by the US military. These are immediately public domain when published because they were created by public funds, so the information should be relatively current.
+The collection also includes a number of public domain engineering training manuals created by the US military. These are immediately public domain when published because they were created with public funds, so the information should be relatively current.
